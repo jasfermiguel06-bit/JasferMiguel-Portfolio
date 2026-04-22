@@ -1,0 +1,269 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ========================= */
+/* 🔥 CYBER / IT BACKGROUND  */
+/* ========================= */
+
+body {
+  color: #e6f1ff;
+  background: radial-gradient(circle at top, #0b1220, #05070f);
+  overflow-x: hidden;
+}
+
+/* grid background */
+body::before {
+  content: "";
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background:
+    linear-gradient(rgba(0,255,200,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,200,0.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+  z-index: -1;
+}
+
+/* ========================= */
+/* SIDEBAR */
+/* ========================= */
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 220px;
+  height: 100vh;
+  background: rgba(10, 20, 35, 0.85);
+  backdrop-filter: blur(10px);
+  border-right: 1px solid rgba(0,255,200,0.2);
+  padding: 50px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.sidebar a {
+  text-decoration: none;
+  color: #7ef9ff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  color: #00ffcc;
+  transform: translateX(6px);
+}
+
+/* ========================= */
+/* MAIN */
+/* ========================= */
+
+.main {
+  margin-left: 240px;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 70px;
+}
+
+.logo {
+  font-size: 34px;
+  color: #00ffcc;
+}
+
+nav a {
+  margin: 0 14px;
+  text-decoration: none;
+  color: #7ef9ff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00ffcc;
+}
+
+/* ========================= */
+/* FULL SCREEN SECTIONS */
+/* ========================= */
+
+.card {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* BIGGER BOX */
+.box {
+  background: rgba(20, 30, 50, 0.75);
+  backdrop-filter: blur(12px);
+
+  width: 95%;
+  max-width: 1200px;
+  padding: 100px;
+
+  border-radius: 18px;
+  border: 1px solid rgba(0,255,200,0.2);
+
+  box-shadow: 0 0 35px rgba(0,255,200,0.15);
+
+  transition: 0.3s;
+}
+
+.box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0 50px rgba(0,255,200,0.25);
+}
+
+/* HERO BOX BIGGER */
+.hero-box {
+  background: rgba(20, 30, 50, 0.75);
+  backdrop-filter: blur(12px);
+
+  width: 95%;
+  max-width: 1300px;
+  padding: 110px;
+
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+
+  border: 1px solid rgba(0,255,200,0.2);
+}
+
+/* ========================= */
+/* TEXT BIGGER */
+/* ========================= */
+
+.hero-text h1 {
+  font-size: 64px;
+  color: #00ffcc;
+}
+
+.hero-text p {
+  margin-top: 20px;
+  font-size: 22px;
+  color: #b8d6ff;
+}
+
+/* BUTTONS */
+.buttons button {
+  margin-right: 12px;
+  padding: 14px 18px;
+  font-size: 16px;
+
+  border: 1px solid #00ffcc;
+  background: transparent;
+  border-radius: 10px;
+
+  cursor: pointer;
+  color: #00ffcc;
+  transition: 0.25s;
+}
+
+.buttons button:hover {
+  background: #00ffcc;
+  color: #0b1220;
+}
+
+/* IMAGE BIGGER */
+.hero-img img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 2px solid #00ffcc;
+  box-shadow: 0 0 25px rgba(0,255,200,0.4);
+}
+
+/* ========================= */
+/* SECTIONS TEXT BIGGER */
+/* ========================= */
+
+.center h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  color: #00ffcc;
+}
+
+.center p {
+  font-size: 22px;
+  color: #b8d6ff;
+}
+
+.skills {
+  font-size: 24px;
+  font-weight: 600;
+  color: #7ef9ff;
+}
+
+/* SOCIALS */
+.socials a {
+  margin: 0 14px;
+  font-size: 18px;
+  text-decoration: none;
+  color: #7ef9ff;
+}
+
+.socials a:hover {
+  color: #00ffcc;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #7ef9ff;
+}
+
+.skills-list {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  padding: 20px;
+  border-radius: 12px;
+
+  background: rgba(0,255,200,0.05);
+  border: 1px solid rgba(0,255,200,0.2);
+  transition: 0.3s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0,255,200,0.2);
+}
+
+.skill i {
+  font-size: 40px;
+  color: #00ffcc;
+}
+
+.skill span {
+  font-size: 18px;
+  color: #b8d6ff;
+}
